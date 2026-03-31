@@ -20,13 +20,6 @@ I explore the intersection of **wireless communication**, **cybersecurity**, and
 - 📡 Co-maintainer of [PicoScenes-Python-Toolbox](https://github.com/wifisensing/PicoScenes-Python-Toolbox) — parsing CSI data for WiFi sensing research
 - 📘 Author of [CythonTutorial](https://github.com/herrtian/CythonTutorial) — a hands-on guide to boosting Python performance with Cython
 
-### 📊 Stats
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=herrtian&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herrtian&layout=compact&hide_border=true&langs_count=8" />
-</p>
-
 ---
 
 *"The best way to understand a system is to build one."*
